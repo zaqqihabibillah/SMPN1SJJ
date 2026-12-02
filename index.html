@@ -1,0 +1,367 @@
+
+
+
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>SMP Negeri 1 Sijunjung</title>
+
+  <meta name="description" content="Website resmi SMP Negeri 1 Sijunjung">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header id="top">
+  <div class="wrap">
+    <nav>
+
+      <a href="#beranda" class="brand">
+        <span class="logo">S1</span>
+
+        <span class="brand-name">
+          SMP NEGERI 1
+          <strong>SIJUNJUNG</strong>
+          <small>Cerdas • Berkarakter • Berprestasi</small>
+        </span>
+      </a>
+
+      <ul id="menu">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#struktur">Struktur</a></li>
+        <li><a href="#program">Program</a></li>
+        <li><a href="#prestasi">Prestasi</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+
+      <div class="tools">
+        <button id="theme" class="ib" aria-label="Ganti tema">◐</button>
+
+        <button id="burger" class="ib"
+          aria-label="Buka menu"
+          aria-expanded="false">
+          ☰
+        </button>
+      </div>
+
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HERO / BERANDA -->
+
+  <section id="beranda">
+
+    <div class="hero-bg"></div>
+
+    <div class="hero-decoration decoration-one"></div>
+    <div class="hero-decoration decoration-two"></div>
+
+    <div class="wrap hero">
+
+      <div class="hero-copy">
+
+        <span class="hero-label">
+          Selamat Datang di
+        </span>
+
+        <h1>
+          SMP Negeri 1
+          <span>Sijunjung</span>
+        </h1>
+
+        <div class="yellow-line"></div>
+
+        <p>
+          Sekolah menengah pertama unggulan di Kabupaten
+          Sijunjung, Sumatera Barat, yang membentuk siswa
+          <strong><span id="typed" class="typed">berilmu dan berakhlak mulia.</span></strong>
+        </p>
+
+        <div class="hero-buttons">
+
+          <a href="#galeri" class="hero-btn primary">
+            <span>▧</span>
+            Jelajahi Foto Sekolah
+            <span>›</span>
+          </a>
+
+          <a href="#prestasi" class="hero-btn secondary">
+            <span>🏆</span>
+            Lihat Prestasi
+            <span>›</span>
+          </a>
+
+        </div>
+
+      </div>
+
+      <div class="hero-image">
+
+        <div class="image-decoration"></div>
+
+        <img
+          src="foto_sekolah.jpeg"
+          alt="Gerbang SMP Negeri 1 Sijunjung"
+          onerror="this.src='https://images.unsplash.com/photo-1580582932707-520aed937b7b?auto=format&fit=crop&w=1000&q=80'"
+        >
+
+      </div>
+
+      <div class="image-indicators">
+        <span class="active"></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+    </div>
+
+    <div class="hero-wave"></div>
+
+  </section>
+
+
+  <!-- STATISTIK SEKOLAH -->
+
+  <section class="statistics-section">
+
+    <div class="wrap">
+
+      <div class="statistics">
+
+        <div class="stat-item">
+          <div class="stat-icon">♧</div>
+          <h2>24+</h2>
+          <p>Guru Profesional</p>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-icon">🎓</div>
+          <h2>24</h2>
+          <p>Rombongan Belajar</p>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-icon">🏅</div>
+          <h2>12+</h2>
+          <p>Program & Ekskul</p>
+        </div>
+
+        <div class="stat-item">
+          <div class="stat-icon">🏆</div>
+          <h2>40+</h2>
+          <p>Prestasi Tercatat</p>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+    <!-- SLIDE 2: GALERI FOTO SEKOLAH (3D COVERFLOW) -->
+    <section id="galeri">
+      <div class="wrap">
+        <div class="gal-head rv">
+          <h2>Foto sekolah</h2>
+          <p class="lead">Geser ke kiri atau kanan untuk melihat fasilitas dan lingkungan belajar sekolah.</p>
+        </div>
+        <div class="c-stage rv" id="cStage"></div>
+        <div class="c-nav rv">
+          <button class="c-btn" id="cPrev">←</button>
+          <div class="c-dots" id="cDots"></div>
+          <button class="c-btn" id="cNext">→</button>
+        </div>
+      </div>
+    </section>
+
+      <!-- BAGIAN PROFIL -->
+
+  <section id="profil" class="profile-section">
+
+    <div class="wrap">
+
+      <span class="section-label">Profil Sekolah</span>
+
+      <h2 class="section-title">Visi & Misi</h2>
+
+      <div class="title-underline"></div>
+
+      <!-- Pertahankan isi visi dan misi lama di sini -->
+
+      <div class="grid2">
+
+        <div class="glass-card">
+          <h3>Visi</h3>
+
+          <p>
+            Terwujudnya peserta didik yang beriman,
+            berakhlak mulia, berprestasi, berbudaya
+            Minangkabau, dan peduli lingkungan.
+          </p>
+
+          <h3>Misi</h3>
+
+          <ul>
+            <li>Menanamkan nilai iman dan takwa.</li>
+            <li>Menjalankan pembelajaran aktif dan kreatif.</li>
+            <li>Mengembangkan bakat dan potensi siswa.</li>
+            <li>Melestarikan budaya Minangkabau.</li>
+            <li>Menjaga lingkungan bersih dan nyaman.</li>
+          </ul>
+        </div>
+
+        <div class="glass-card">
+          <h3>Akreditasi Sekolah</h3>
+
+          <div class="seal">
+            <i>A</i>
+          </div>
+
+          <p>Terakreditasi A.</p>
+
+          <dl>
+            <dt>Status</dt>
+            <dd>Negeri</dd>
+
+            <dt>Jenjang</dt>
+            <dd>SMP</dd>
+
+            <dt>Kurikulum</dt>
+            <dd>Kurikulum Merdeka</dd>
+
+            <dt>Alamat</dt>
+            <dd>Kabupaten Sijunjung</dd>
+          </dl>
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+    <!-- SLIDE 4: STRUKTUR PIMPINAN, GURU & TATA USAHA -->
+    <section id="struktur">
+      <div class="wrap">
+        <!-- Bagan Pimpinan (Full Photo Cards) -->
+        <div class="gal-head rv">
+          <h2>Struktur organisasi</h2>
+          <p class="lead">Kepala sekolah memimpin jalannya akademik bersama wakil kepala sekolah.</p>
+        </div>
+        <div id="org" class="rv"></div>
+
+        <!-- Slider Majelis Guru -->
+        <div class="gal-head rv" style="margin-top: 100px;">
+          <h2>Majelis guru</h2>
+          <p class="lead">Mengenal lebih dekat 24 tenaga pendidik dan wali kelas profesional.</p>
+        </div>
+        <div class="c-stage rv" id="gStage"></div>
+        <div class="c-nav rv">
+          <button class="c-btn" id="gPrev">←</button>
+          <div class="c-dots" id="gDots"></div>
+          <button class="c-btn" id="gNext">→</button>
+        </div>
+
+        <!-- Slider Tata Usaha -->
+        <div class="gal-head rv" style="margin-top: 100px;">
+          <h2>Tenaga Tata Usaha</h2>
+          <p class="lead">Tim administrasi, keuangan, dan staf pendukung operasional sekolah.</p>
+        </div>
+        <div class="c-stage rv" id="tuStage"></div>
+        <div class="c-nav rv">
+          <button class="c-btn" id="tuPrev">←</button>
+          <div class="c-dots" id="tuDots"></div>
+          <button class="c-btn" id="tuNext">→</button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SLIDE 5: PROGRAM SEKOLAH (GLASSMORPHISM EFFECT) -->
+    <section id="program" class="bg-mesh">
+      <div class="wrap">
+        <h2 class="rv">Program sekolah</h2>
+        <p class="lead rv">Pilih kategori untuk menyaring program unggulan.</p>
+        <div class="filters rv" id="pf"></div>
+        <div class="progs" id="progs"></div>
+      </div>
+    </section>
+
+    <!-- SLIDE 6: PRESTASI SEKOLAH -->
+    <section id="prestasi">
+      <div class="wrap">
+        <h2 class="rv">Prestasi sekolah</h2>
+        <p class="lead rv">Capaian siswa dan sekolah dari tahun ke tahun.</p>
+        <div class="tl" id="tl"></div>
+      </div>
+    </section>
+
+    <!-- SLIDE 7: KONTAK -->
+    <section id="kontak">
+      <div class="wrap">
+        <h2 class="rv">Hubungi kami</h2>
+        <p class="lead rv">Pertanyaan tentang pendaftaran, kunjungan, atau kerja sama.</p>
+        <div class="ct rv">
+          <div>
+            <p><b>Alamat</b><br>SMP Negeri 1 Sijunjung, Kabupaten Sijunjung, Sumatera Barat</p>
+            <p><b>Jam layanan</b><br>Senin sampai Sabtu, 07.00 sampai 15.00 WIB</p>
+            <p><b>Surel</b><br>(isi surel sekolah)</p>
+            <p><b>Telepon</b><br>(isi nomor sekolah)</p>
+          </div>
+          <form id="f">
+            <input name="n" placeholder="Nama lengkap" required aria-label="Nama lengkap">
+            <input name="e" type="email" placeholder="Surel" required aria-label="Surel">
+            <textarea name="m" rows="4" placeholder="Pesan Anda" required aria-label="Pesan"></textarea>
+            <button class="btn p" type="submit" style="border:0">Kirim pesan</button>
+            <p class="note" id="note" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- NAVIGASI BAWAH KHUSUS HP -->
+  <nav class="mobile-bottom-nav" aria-label="Navigasi bawah">
+    <a href="#beranda" class="bottom-link active"><span>⌂</span><small>Beranda</small></a>
+    <a href="#galeri" class="bottom-link"><span>▧</span><small>Galeri</small></a>
+    <a href="#profil" class="bottom-link"><span>▤</span><small>Profil</small></a>
+    <a href="#struktur" class="bottom-link"><span>♧</span><small>Struktur</small></a>
+    <a href="#prestasi" class="bottom-link"><span>🏆</span><small>Prestasi</small></a>
+    <a href="#kontak" class="bottom-link"><span>☎</span><small>Kontak</small></a>
+  </nav>
+
+  <footer>
+    © <span id="yr"></span> SMP Negeri 1 Sijunjung. Seluruh hak dilindungi.
+  </footer>
+
+  <button class="ib" id="up" aria-label="Kembali ke atas">↑</button>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
